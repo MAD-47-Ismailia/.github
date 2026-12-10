@@ -50,11 +50,6 @@ This was the first team-based project we worked on, and below are the teams that
     </td>
   </tr>
   <tr>
-    <th align="center">Team A</th>
-    <th align="center">Team B</th>
-    <th align="center">Team C</th>
-  </tr>
-  <tr>
     <!-- TEAM A -->
     <td align="center" valign="top">
       <table>
@@ -159,6 +154,11 @@ This was the first team-based project we worked on, and below are the teams that
         </tr>
       </table>
     </td>
+  </tr>
+  <tr>
+    <th align="center">Team A</th>
+    <th align="center">Team B</th>
+    <th align="center">Team C</th>
   </tr>
 </table>
 
