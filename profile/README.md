@@ -157,7 +157,7 @@ This was the first team-based project we worked on, and below are the teams that
         <tr>
           <td align="center" colspan="2">
             <a href="https://github.com/manarahmed2" target="_blank" rel="noopener noreferrer" style="color: inherit; text-decoration: none;">
-              <img src="https://wsrv.nl/?url=github.com/manarahmed2.png%3Fv%3D4&w=150&h=150&fit=cover&mask=circle"/>
+              <img src="https://wsrv.nl/?url=github.com/manarahmed2.png%3Fv%3D4&w=150&h=150&fit=cover&mask=circle" width="75" height="75" alt="Manar"/>
               <br/>
               <strong>Manar</strong>
               <br/>
