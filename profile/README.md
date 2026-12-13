@@ -25,17 +25,17 @@ This was the first team-based project we worked on, and below are the teams that
 <table width="100%">
   <tr>
     <td width="33.33%" align="center">
-      <a href="https://github.com/MAD-47-Ismailia/TEAM-A-REPOSITORY" target="_blank" rel="noopener noreferrer">
+      <a href="https://github.com/MAD-47-Ismailia/I-Wish-Java-Project-Team-A" target="_blank" rel="noopener noreferrer">
         <img src="https://github.com/user-attachments/assets/173ca463-e96d-4f87-a3ef-19e503a3bac5" width="100%" alt="Team A Project"/>
       </a>
     </td>
     <td width="33.33%" align="center">
-      <a href="https://github.com/MAD-47-Ismailia/TEAM-B-REPOSITORY" target="_blank" rel="noopener noreferrer">
+      <a href="https://github.com/MAD-47-Ismailia/I-Wish-Java-Project-Team-B" target="_blank" rel="noopener noreferrer">
         <img src="https://github.com/user-attachments/assets/920af790-c370-4bf4-994b-61f2c95c927c" width="100%" alt="Team B Project"/>
       </a>
     </td>
     <td width="33.33%" align="center">
-      <a href="https://github.com/MAD-47-Ismailia/TEAM-C-REPOSITORY" target="_blank" rel="noopener noreferrer">
+      <a href="https://github.com/MAD-47-Ismailia/I-Wish-Client-Team-C" target="_blank" rel="noopener noreferrer">
         <img src="https://github.com/user-attachments/assets/1b910518-57ae-46f1-8440-2fbf10d9c184" width="100%" alt="Team C Project"/>
       </a>
     </td>
@@ -157,7 +157,7 @@ This was the first team-based project we worked on, and below are the teams that
         <tr>
           <td align="center" colspan="2">
             <a href="https://github.com/manarahmed2" target="_blank" rel="noopener noreferrer" style="color: inherit; text-decoration: none;">
-              <img src="https://wsrv.nl/?url=github.com/manarahmed2.png&w=150&h=150&fit=cover&mask=circle" width="75" height="75" alt="Manar"/>
+              <img src="https://wsrv.nl/?url=github.com/manarahmed2.png%3Fv%3D4&w=150&h=150&fit=cover&mask=circle"/>
               <br/>
               <strong>Manar</strong>
               <br/>
