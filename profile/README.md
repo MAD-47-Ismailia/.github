@@ -1,4 +1,4 @@
- <img width="100%" alt="ITI MAD Ismailia Branch Banner" src="https://github.com/user-attachments/assets/f4edcf86-b80e-47d0-9815-e8fbf1c92f88" />
+<img width="100%" alt="ITI MAD Ismailia Branch Banner" src="https://github.com/user-attachments/assets/f4edcf86-b80e-47d0-9815-e8fbf1c92f88" />
 
 # MAD 47 — Java Development Projects
 
@@ -26,7 +26,7 @@ This was the first team-based project we worked on, and below are the teams that
   <tr>
     <td width="33.33%" align="center">
       <a href="https://github.com/MAD-47-Ismailia/I-Wish-Java-Project-Team-A" target="_blank" rel="noopener noreferrer">
-        <img src="https://github.com/user-attachments/assets/173ca463-e96d-4f87-a3ef-19e503a3bac5" width="100%" alt="Team A Project"/>
+        <img src="https://github.com/user-attachments/assets/3690eb23-5955-4d5e-9553-f3bcfba37550" width="100%" alt="Team A Project"/>
       </a>
     </td>
     <td width="33.33%" align="center">
