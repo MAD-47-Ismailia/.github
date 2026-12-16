@@ -26,17 +26,17 @@ This was the first team-based project we worked on, and below are the teams that
   <tr>
     <td width="33.33%" align="center">
       <a href="https://github.com/MAD-47-Ismailia/I-Wish-Java-Project-Team-A" target="_blank" rel="noopener noreferrer">
-        <img src="https://github.com/user-attachments/assets/3690eb23-5955-4d5e-9553-f3bcfba37550" width="100%" alt="Team A Project"/>
+        <img src="https://github.com/user-attachments/assets/57ec82c8-bbef-46d2-99f2-832d55334b40" width="100%" alt="Team A Project"/>
       </a>
     </td>
     <td width="33.33%" align="center">
       <a href="https://github.com/MAD-47-Ismailia/I-Wish-Java-Project-Team-B" target="_blank" rel="noopener noreferrer">
-        <img src="https://github.com/user-attachments/assets/920af790-c370-4bf4-994b-61f2c95c927c" width="100%" alt="Team B Project"/>
+        <img src="https://github.com/user-attachments/assets/80eaefe1-0db9-411a-8fd7-5460c185f694" width="100%" alt="Team B Project"/>
       </a>
     </td>
     <td width="33.33%" align="center">
       <a href="https://github.com/MAD-47-Ismailia/I-Wish-Client-Team-C" target="_blank" rel="noopener noreferrer">
-        <img src="https://github.com/user-attachments/assets/1b910518-57ae-46f1-8440-2fbf10d9c184" width="100%" alt="Team C Project"/>
+        <img src="https://github.com/user-attachments/assets/a61d5431-6592-43d1-aa76-b094267af43a" width="100%" alt="Team C Project"/>
       </a>
     </td>
   </tr>
