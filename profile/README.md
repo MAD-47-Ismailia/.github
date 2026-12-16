@@ -26,7 +26,7 @@ This was the first team-based project we worked on, and below are the teams that
   <tr>
     <td width="33.33%" align="center">
       <a href="https://github.com/MAD-47-Ismailia/I-Wish-Java-Project-Team-A" target="_blank" rel="noopener noreferrer">
-        <img src="https://github.com/user-attachments/assets/57ec82c8-bbef-46d2-99f2-832d55334b40" width="100%" alt="Team A Project"/>
+        <img src="https://github.com/user-attachments/assets/38ff856b-08c8-4f0c-937b-63faf37e8fc2" width="100%" alt="Team A Project"/>
       </a>
     </td>
     <td width="33.33%" align="center">
